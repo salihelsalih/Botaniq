@@ -1,0 +1,12 @@
+# Derlenmiş dosyalar
+out/
+*.class
+
+# IDE dosyaları
+.idea/
+*.iml
+
+# Büyük medya ve yerel çıktı dosyaları
+video.mp4
+*.mp4
+*.pdf
